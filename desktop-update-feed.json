@@ -6,72 +6,72 @@
       "role": "teacher",
       "platform": "darwin",
       "arch": "arm64",
-      "version": "1.0.14",
-      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.14/ClassHelm-Teacher-mac-arm64-1.0.14.zip",
-      "size": 128598983,
-      "sha256": "d810513fc40dc290ff57f544155c08f975c5c906975ab476d7b29a47d32e29f9",
+      "version": "1.0.15",
+      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.15/ClassHelm-Teacher-mac-arm64-1.0.15.zip",
+      "size": 128600967,
+      "sha256": "988cd41c362a108da738dfa977a75164d466d5cf36af29a4de776c6e2edd0e0f",
       "format": "mac-zip",
-      "signature": "hSEmmGo7UgF6YJRy1sId0xaGJP5Bv86mM19t39llq/uNkYz6FjJT21oIUFRSH99i0Gb1+AteUR0BLCpqUBFtX6ITci1WSZHAZD39/gXuNvnZx0rG0Yr4vRT3feRDgPArenb+s4/Q9xMn3YapQMC1FKh01DJngXOpT2gTkNKKd86t0cYiSyPsFuEmSL9SbL22fHb3awk13mjFIkXLmFTC/OP+NC7tV3+uAgZYNxtTuVQw5swZe2r5NGeFZ/zp4Uoqq98ZzH2pn/QqfGOAXGN48tztEoWU6mf0q02tAtDdF+QHYSrAKwHmukxzAw8S3sfb1/1tXx7whYVyvFwKXhHzl7pMn/zTrOa1acjQZpk1Ji91vkYDUQIrPQEyjBaeTMbqB1mtWfILep99SDLqle5M5zirDXHKxa+oxy4eLBYit3++XgUrLSVSehpceuvigroX81s+WRxpseeodF160ZxdPuonmSGyV3hnRUF5d7Qh3KTfh8cUdhefNk6vcitmFfXh"
+      "signature": "q2M/4srzpoGgfPpKvW+BAGbYn2qA+chjShbMATUXDz5sgHXo9FiYQWn7luZXfKhBcil14uMSwWEEb7BybYExD5mQRZrNeV1Tztgpgx1Orze7v4mwZ6imoriBY1eb/qXNfGtNt10HOpDhYGVbpYThdFUdL2q4cRDG+X8oJe23MH+mgSMxZkxq6W90RXFHO4fRgRkxRtGDAr7owxFlRY3wz6QK1RhTrpGt16x2f+usbWhw754UjjaK+bIXar3PcTymVEF/L743xsT37JEphtsvPcrU/4/ZKs71gzODKMMni/XsZrth0tacsh6QfmWbW0gWIC1iSVeWQa78QpDc6+6Kn9fuSCvGuaSzGe8c/eO06rwqST7WcV2ZJCtbrMMCLmMeeDPpHWPb9A71ZFkot2j4r0aP5wZ+um5Vlqqbn79BOz1CPK1RYilEKeoTr09LqTT/MxY7AIfoHfCWpXzoCv5TI0yHdmWGrOaTwkalFLSSUmdMwBzioSvDPW8L9sHnMkKO"
     },
     {
       "protocol": 1,
       "role": "teacher",
       "platform": "darwin",
       "arch": "x64",
-      "version": "1.0.14",
-      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.14/ClassHelm-Teacher-mac-x64-1.0.14.zip",
-      "size": 135632248,
-      "sha256": "6b548743d9457aed9f2fbea640e521b4c39071f043fda96b6105b43a22410ab8",
+      "version": "1.0.15",
+      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.15/ClassHelm-Teacher-mac-x64-1.0.15.zip",
+      "size": 135634231,
+      "sha256": "1ecc2319398b052863152fd8eaa9d7e3698ab3a8429526b8b5985345f383a724",
       "format": "mac-zip",
-      "signature": "TvcqzXn3EWn1j5lPXxzJqWTUQPYVGL1kGNjRQ0agwDn92hPUeVC53c20K+i6UpTlsVuFfzd0nWhrIFzQfil+tgXGbtoWO+pg7I/bD5fKj69zSDe68HMb8QrSWD/X6cuyWihdBRPD6oygEdPaOOyg+ksigRsqJK2+Lnw/Otsgl8O/fdROMuRLswc1m4u8kjG2h+8HKk+ZTt+gMXi05RbMbeyzmhc32Ua+1T0imsepMLlRQmFgU1Q3ANw4jJ799FD7EBgVDyg2JTJ9NwfddgiP4R4fjhbjW3BRI/E7Ep2FpB9japuprzmyS8WddBaLCEvoOm4vEdQNrnQ6bGrzy2t0qB7X3prjngP5VwjBonjH+KOLPWLleWJyKx94U4OuOY5iQ9wkOJBMHaPZsGdxAol5TfjhlgtoVnznWPrABkzE4CegJCqr9wUag/xirDE3tFeDL/D02q7V0ZaRZcVf4kHj1Avd3t5blJBDabSNrJXra/xxq2euf2MCrfEZAh/JM7id"
+      "signature": "p7mLkeEkvRsKMGpWwH4x9oBZYZ5FrqOpk8/+7DwC2KXBe3d5x7/5TjpEyhRD3P+2Ih/N6YkR53G0iB0MaGxMGQu+gEJ1UxAD1TGqAA1Qzsv2eAmiDuzZgdXLzya4MOmb6PUIMqm1HBJIw+r57jCcRZT90tp28WCX3f3uAZwlgdO4Jbn2VXJfJ3nu+UdVPG60mtLVh4YY5bJcLT5PX4PmgQPRa3K0U0aInxzDfhMr3j8p1vIX7FrA6Mps42QUk0zL06n4oXfOixCR/bJZVx5BRwWqlh7g7EPLAfLRVtXseB0OX0Z7+wQpIUWNM4Cojna0srKZ+ZvJg6oSwOU2g/AvlKnLZp1OPMqWTul85Y8bMTTvwRAsSAc6fQDEDTdMibP8q8sHsjepVBSgQ9mLvK2hc8fvBPJyngtMBamnxDkkK+lH4u19wMa/qckDAh7y+e692ktPXZYUw78Jvj9Kj4ZnhGrbpuoI1zKCmHBv2E9RM7TEfRhsQAtOQ175NDV7h15R"
     },
     {
       "protocol": 1,
       "role": "teacher",
       "platform": "win32",
       "arch": "x64",
-      "version": "1.0.14",
-      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.14/ClassHelm-Teacher-Windows-x64-1.0.14-Setup.exe",
-      "size": 112988957,
-      "sha256": "8b08ed64c74a979cd03b48b6616713b69729a0ac06b4e015c9faa58667358670",
+      "version": "1.0.15",
+      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.15/ClassHelm-Teacher-Windows-x64-1.0.15-Setup.exe",
+      "size": 112988739,
+      "sha256": "16f8f2b5453192aa5dc1c8c288abb8e910f0aa5d3f5152355b51c44611f8aef4",
       "format": "nsis",
-      "signature": "pCV7jVSsRPV0hRwkmEJrpBHGDG174Ij081GUE+kPg1VeIK6elH9j/foPw4HofWE3/4hIXSKfTvctSM/G2ShlNjJ8ROWdrdW6WLTakRW0Rb3REcn/FQUpiPZV2nXUtIfiUYI74Z3cyJkTqsMuZO7gB1BMFDUv2WPjd3zMdrlwOLaUV4yt8ZRU8TCbMb8mJfpIEBaj0f72cNk76BALrOe2ux/92qNLX2qZmxgXGdcH4skblUnJAebBWbtSBBoMfZ1s2G6WmyRfBGrJbex+zQZMV9XjF09X/S8rREA94ISA6NYUGjkDPbkyDIfIheUZgQVeyvJasGN8x4bdYgjEUcZpE8DHQMk2sTjbMAropn0qPDsDf/RH2ZaJ8lIJx1KNXuVtHzEm9YK0FHBzUYiQ/77FqOyDb2/hS5NUgBzYigH7oYMjLgizZvtWXNVYi0Eiq+07WXbL6IZWYkF7DayFEjLfmuoEwC+auWc9d/6jaU7fKwb9Ntj6MFQ5OXJOGW9n6tF+"
+      "signature": "M5eKklqXMkeALqCusXJIBZeJcHvDbxB6lteURz/HK8iSO1zxq0rxq7Q7sM3AndVpsMCo4GiEH0ziwNbX02g7zHOTuEx5whSqeadnSmd+JSttkmNujIbCVVMRSdP3vWp6jOlZzH0LyxKVeK2r4GYqT1q9b70nMA/KHFzJ54s5BrkWZrdwW/4OEq1UCCvNLBPpz+kVB3jcyJBM86yOR5z/pLHRnoCDcB5yfdo5mna/husKEam8BdQtwMy33945oqFZTyZ9ZzzXocJyFeSsdL8R/ESj10oF+9zuD3xnk+eUGXgCA9EUT7ieGqkn8PLFu1qTZYet/RTjAsgzNPM1mEy3AmWPt/p4G0BHA1q9fqtHMwCiXxFIAsS5kwekCMY7pmRZoejO1vXS+YUKLAziw2i5fizfrp7LjW3kNPBjQzuwPw5sQBGgh3YdPA3BVIExRW/fXyvWxyOOjTxfm6jAGJ7+Jz11Y1DNcCdnIvTe9v4sP9oOj6dsNswU9iOBDafnaFrf"
     },
     {
       "protocol": 1,
       "role": "inspector",
       "platform": "darwin",
       "arch": "arm64",
-      "version": "1.0.14",
-      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.14/ClassHelm-Inspector-mac-arm64-1.0.14.zip",
-      "size": 128624967,
-      "sha256": "692b79d5ec8e0de4c1769fe9e440b8dfba735068082b2332086fbfc833db5a12",
+      "version": "1.0.15",
+      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.15/ClassHelm-Inspector-mac-arm64-1.0.15.zip",
+      "size": 128626960,
+      "sha256": "b468843c2be62bb51c245509ff14842f5fad1ca80626238d3d1bb7af541d0a90",
       "format": "mac-zip",
-      "signature": "m3EU29Lu4TnKB+zjKGVeo3CvUeeqoCFpZHbf12zANDNKGjesVkUuVreUhPivh3SovmSG3Z8KO/VaId6xWYtSGPsJUjKKkx7Ky935yYVbyS47j4XkP3bLLqb3xwqJhmZKWq2g7G9r+cV5E42CJnOQ69f0AvnPE4msfi1athHV+EEohxp3XSRwc8yiIgk9tfYHTLel8AgbIho4mM/v6TNakHk0Nm0mi3MfYhCkahuVOhGnP2S/KaPZnBW67OR/OvqiRQdHmOHvvvekbL2NY5J+JwRQ82GMDdPTeNC3EankbyOTjoBh6cI+2wWnveQhIj1bUPHrImwjOWyoE86nz6+qkFLbt3V40MomIsTPP3z0Oqhnx4wcQ6vyKO2gFVk9CyusLuKvQ20ZCEmDAGVsKAB202VEqh5fcL4EUsmg30+CS0z+qr21P9JQtFYEUUZB5qCKMEHBz74l0AtcuYDBbv/sAFtllZpg90FB1jftfGSLGowfobRCl3jvpG55CGirbDwO"
+      "signature": "nsrkvHzFuPZT2HVJ71Sj+GgRnhiyuTajdo4KgaMHzNCPAJbyySfsIcbZiH87SZ0g4Z6BhCtZzInP39Pw3M3MayzDzF6GF2ioYHkfAuSECv4xlI0DMp+R1FUGwG3nWB+gKHK/LGO6XQPyF7HdjZb+d8RHhxSTTDbne2+J5G4Me1yMELAdMh5+Cwr2s2uUQ5NE7t1D+BfoTqgR2GJDjYkSrf9ajK8oLsQLi1c6Gehjr5zgtq6Dz2eP4Vm42N7aGeIRd3YjCiiZfuTNCzE4iH0WzY7K26lfX32CfMidCYG87VkQOGWpmU9G8vdeU3zfNmhGFIVwY+rahgpsAkd1Sz5JCoun8RYOTkNW9DEUDCTJxjhck77cu7jl1ItWToVX1wTJD9gHtYnqlnDo8RoP69sV9w58AiJxQfxTOo1T7DKfNtQYnWkipuBzJMz05jl94lwYPrYw4J3hVR9r1ESv+gR3K8urKcHYaGie/v18mQjTenQg4KV7lligajtBVwAZ3KEx"
     },
     {
       "protocol": 1,
       "role": "inspector",
       "platform": "darwin",
       "arch": "x64",
-      "version": "1.0.14",
-      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.14/ClassHelm-Inspector-mac-x64-1.0.14.zip",
-      "size": 135658232,
-      "sha256": "a7d650c7a8b833145d647f11ac761e1b042917c5f4f775a87cd6aad112fa3409",
+      "version": "1.0.15",
+      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.15/ClassHelm-Inspector-mac-x64-1.0.15.zip",
+      "size": 135660202,
+      "sha256": "d20b69d55237d6f033bbf758a8e758db3ee0fb0f601b44987a1c6e2d5d72d025",
       "format": "mac-zip",
-      "signature": "U27qbvBOy/ViDP4i/V+9sL+07ZmKSlwKHpjGopn/mg5PfelBLRVRAgFbJ9T/VLhBqyQlEfTnqAh+KQDjqCMNvcbnx+5VO5Ly3MFLhQEaAohF1R6kYtJb9RjKV8P8smHafLsjJ+vmFngP103DpxhdovgM4PE9CLVCbZ+QkPtn5yz6Y1dxDrdCv/7LUNVBghhfLvP3+UEQfGTS85aKmaet7dIS0MBONk3kQctQM2y9T15Y32NgAzQEFw97fQkjD02w1Hc3kfVzExD9nlyYkDb153PmVYjaupltmS2tL5ie+6vyrI2Cy5xyt6cxCuQdt79XsqVRsWhx5f14Xu+GqyTT747u0lyOhPrVjzw2mmJtAorqiW7b/eLsVwojFX2oNAWEKDb6jiknSWfmZWy1gGOaRQe2r12LKUhNJoBm3sYxIQx6eBohkW3XBMhUOF5gaytVkFQwIhsP0jlptYyxTWNM0426AOZ9WPvwtM54JN9OEhvivr1Ogv/IqURk303JUFZx"
+      "signature": "I92r5w7Cwdl5wUW+W7wONXpUCY9qrJKvlmeuHq/GMgSMIlp7QY5Jjp4bQjmlyLQzYHm2EEXkSQF3PVw6AqNA2aWsErblUNXYi1Ew3XxJwDiiK9mDyqZ3dwXYC5hpdQjoDtdoepfHgAHjM1y79rdbXqUPnhVpgGsVX6iVBzvfD6DABfIAYqhSwp9KxFQpWCcE/e9G+ofa3wpIbNZp49+8EUZtR0FzFt9ILq3Gcp+URZq7/O1bdYjALin3eKxDglWwVCHl1iWZZuK/hdpCLiUFvcr/+ag8ypRuewL7GExakuRgWxYMJBqSv3gwquofaVbpaE7/SVRHixD9KiwTB5z+SDFzPI5ZlGINuvp2RfpHZy+PwXGnvp81dEgINe2cEPwoYVLlN89NHPu9aMIjOKlBAAJ1cfC7bbwU0dOGX4cV+Lox7XvXLbPvzUKE4PZ4Dl7GKPsxKcVjIBAA5rJ7JW5WzkgZO/9RZ+PDNFeQHyikjEakEmfe5RhK1MZMuS0daH4i"
     },
     {
       "protocol": 1,
       "role": "inspector",
       "platform": "win32",
       "arch": "x64",
-      "version": "1.0.14",
-      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.14/ClassHelm-Inspector-Windows-x64-1.0.14-Setup.exe",
-      "size": 112989611,
-      "sha256": "b6ea64a3d28caccb8b3b0dd57514222bc093531b0ef1b2f185be9186024afbef",
+      "version": "1.0.15",
+      "url": "https://github.com/0810Kevin/classhelm-releases/releases/download/v1.0.15/ClassHelm-Inspector-Windows-x64-1.0.15-Setup.exe",
+      "size": 112989376,
+      "sha256": "4be840288e801ff3ca6c3d8359abb7519e2a7c7e702586837a89920b02337f48",
       "format": "nsis",
-      "signature": "iQj//bgtFW3MqAUTrjt/HhLF2JGtPsU290Xl6Xj5kXq8pbxfFpmWhReh2gV4SDCC5RPOpxbPT1+vyxJwQDjV98VMCtrm6PTRcvcIsoVON0hrLTqX2yuGaiwBl4pdMjHaeabaMtDpG1FJgNpjdujJZnowFrEWFGlylL7aVd4JTmFUXpzzZuifAXesKFkuIUdFz9OVpXODjAt0dKGun7CuQc9zYBDtKMcNpctPc/vxDIzu8rLkAOUqPTdDzUa46hZVqcgzbvCMAVjfn8KYgBFl0mGRflakVl5vPWDBTSST8rfb1j6lwwwz7dP7Ex9wiWn9xlHYlJ1gcY1dYmsRRzETglW0ZCsGEFo6InBTs4S7Ii5CjXmWSEiIYhgH1rbvuJMO9Hvro0XIEXTTmi0+m73eTNHPKwPtu84aSOuP7TsvUlMiOj4tehzbi9R/d6hVntzuYUKOkMzBBIXC2QDqfPJTpm0gUqnICDXVUzJ8UYhQQh/BxXIxwbMZDjonQ4W2XLZ3"
+      "signature": "CaJDS3v5oWxIc51LOLFXuDHzYmWDbsnHxRiV3VBYgWyktXEMBl4RGVk23xSQyCbJIvk3NdY3tJOVEQQ1q3iNTKYJffH7NsJhY4QH3Vb18+JQod+c7VHImR1olHUD6LLzEtQCg/2uIXqGdatBLp+5a/0w8eVrlAkPunNNTc7RKKCre2y9cSWEPNStSj2eVrSYURASbe0RqjEttonaH3oGzf1u7ge2lsve5VOo4sKrgZkw4KtahULvy4f519qqvK3fEGYxZ5KggyWN1Do3VFYCw0FIC+yQXreeQ9d0buWVsTmcoeHulv5U+CHBTGBOYi2Vag3ehCyLcYlTDUs1490Jc2J2hRv8kNPRF/RohGeSknYU55JiLyeDDp92Hv184BQD7+2eonBCabdV3YdMsYdLb/E3ylsl+YY0sU+kwdQV1UMpdPAze3ML2pxxsytEA+lvHy8ZCO5n6diEc8R4qyDlmx9YedjWeKPY07E/4CkIQYCoy/CHDxXU7BQ4Q4zTB7T0"
     }
   ]
 }
